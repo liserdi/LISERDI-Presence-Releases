@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "updatedAtUtc": "2026-12-15T00:38:00Z",
+  "codes": [
+    {
+      "code": "SEASON2CELEBRATION",
+      "title": "Подарунок до другого сезону",
+      "region": "Global",
+      "status": "active",
+      "confirmedActive": true,
+      "verifiedAtUtc": "2026-12-15T00:38:00Z",
+      "expiresAtUtc": null,
+      "expiryLabel": "До техобслуговування 10.03.2027",
+      "rewards": [
+        "Abyssal Forge Reward Voucher ×1",
+        "Resurrection Spiritstone ×25",
+        "Sync Stone (Unique) ×5",
+        "Wrath Materials Selection Chest ×1",
+        "Rare Theostone Selection Chest ×1",
+        "Key: Hidden Cube ×5",
+        "Growth Pet Chest ×20",
+        "Ascension Binding Chest ×20",
+        "Skin Chest (10 times) ×10"
+      ],
+      "sourceName": "NCSOFT · офіційне оголошення",
+      "sourceUrl": "https://lounge.plaync.com/feed/83702?ip=4608"
+    },
+    {
+      "code": "THANKSFROMAION2",
+      "title": "Подарунок за нагороди Korea Game Awards",
+      "region": "Global",
+      "status": "active",
+      "confirmedActive": true,
+      "verifiedAtUtc": "2026-12-15T00:38:00Z",
+      "expiresAtUtc": "2027-03-03T07:00:00Z",
+      "expiryLabel": "03.03.2027 о 08:00 CET",
+      "rewards": [
+        "Sync Stone (Unique) ×10",
+        "Soul Codex: Reset ×15",
+        "Growth Pet Chest ×100",
+        "Skin Chest (10 times) ×10",
+        "Odyle Energy ×5",
+        "Appearance Change Voucher (30 Days) ×1",
+        "Customization Voucher ×3",
+        "Instant Clear Ticket: Nightmare ×20",
+        "Battle Enhance Scroll ×20",
+        "Life Crystal ×100",
+        "Superior Speed Scroll ×20",
+        "Superior Courage Scroll ×20",
+        "Superior Benediction Scroll ×20"
+      ],
+      "sourceName": "NCSOFT · офіційне оголошення",
+      "sourceUrl": "https://store.steampowered.com/news/app/3393110/view/675137971401261150?curator_clanid=41316928&l=english"
+    }
+  ]
+}
