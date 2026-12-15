@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "updatedAtUtc": "2026-12-15T18:23:00Z",
+  "campaigns": [
+    {
+      "id": "aion2-badge-season2-2026",
+      "title": "Aion 2 Badge",
+      "campaignType": "subscription",
+      "region": "Категорія AION 2 на Twitch",
+      "description": "Бейдж Twitch за підписку або подаровану підписку стримеру в категорії AION 2 під час запуску Season 2. Це не внутрішньоігровий предмет і не безкоштовна нагорода за перегляд.",
+      "startsAtUtc": null,
+      "endsAtUtc": "2026-12-19T07:58:00Z",
+      "claimUntilUtc": null,
+      "requiresPaidSubscription": true,
+      "isInGameReward": false,
+      "verifiedAtUtc": "2026-12-15T18:23:00Z",
+      "rewards": [
+        {
+          "name": "Бейдж AION 2 на Twitch",
+          "quantity": "×1",
+          "watchMinutes": null
+        }
+      ],
+      "sourceName": "DropScope · незалежний трекер",
+      "sourceUrl": "https://dropscope.games/game/aion-2",
+      "officialUrl": "https://www.twitch.tv/directory/category/aion-2"
+    },
+    {
+      "id": "aion2-daevasgiving-2026",
+      "title": "Daevasgiving",
+      "campaignType": "watch",
+      "region": "Global · сервери Korea і Taiwan не беруть участі",
+      "description": "Перегляд стримів завершився 10 грудня. Якщо нагороди вже були зароблені, їх ще можна забрати в інвентарі Twitch до зазначеного терміну.",
+      "startsAtUtc": "2026-11-25T14:00:00Z",
+      "endsAtUtc": "2026-12-10T07:59:00Z",
+      "claimUntilUtc": "2026-12-24T07:59:00Z",
+      "requiresPaidSubscription": false,
+      "isInGameReward": true,
+      "verifiedAtUtc": "2026-12-15T18:23:00Z",
+      "rewards": [
+        {
+          "name": "Resurrection Spiritstone",
+          "quantity": "×15",
+          "watchMinutes": 30
+        },
+        {
+          "name": "Artisan's Roasted Fogus",
+          "quantity": "×15",
+          "watchMinutes": 60
+        },
+        {
+          "name": "Customization Voucher",
+          "quantity": "×3",
+          "watchMinutes": 120
+        },
+        {
+          "name": "Appearance Change Voucher (7 Days)",
+          "quantity": "×1",
+          "watchMinutes": 240
+        },
+        {
+          "name": "Battle Enhance Scroll",
+          "quantity": "×20",
+          "watchMinutes": 360
+        },
+        {
+          "name": "Soul Codex: Reset",
+          "quantity": "×3",
+          "watchMinutes": 480
+        },
+        {
+          "name": "Sync Stone (Unique)",
+          "quantity": "×6",
+          "watchMinutes": 600
+        }
+      ],
+      "sourceName": "AION 2 · офіційна новина Steam",
+      "sourceUrl": "https://store.steampowered.com/news/app/3393110/view/675137971401261893",
+      "officialUrl": "https://aion2.plaync.com/en-us/twitchdrops/index"
+    }
+  ]
+}
