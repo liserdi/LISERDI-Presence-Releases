@@ -1,7 +1,37 @@
 {
   "schemaVersion": 1,
-  "updatedAtUtc": "2026-12-15T00:38:00Z",
+  "updatedAtUtc": "2026-12-16T13:45:00Z",
   "codes": [
+    {
+      "code": "AION2WITHYOU",
+      "title": "Святковий купон до 2026 року та Нового року",
+      "region": "Global",
+      "status": "active",
+      "confirmedActive": true,
+      "verifiedAtUtc": "2026-12-16T13:45:00Z",
+      "expiresAtUtc": null,
+      "expiryLabel": "До техобслуговування 03.03.2027",
+      "rewards": [
+        "Resurrection Spiritstone (Bound) ×10",
+        "Odyle Energy (Bound) ×10",
+        "Splendent Skin Chest: Weapon (10 times) (Bound) ×10",
+        "Splendent Skin Chest: Armor (10 times) (Bound) ×10",
+        "Splendent Skin Chest: Accessory (10 times) (Bound) ×10",
+        "Battle Enhance Scroll (Bound) ×50",
+        "Ultimate Courage Scroll (Bound) ×30",
+        "Ultimate Speed Scroll (Bound) ×30",
+        "Ultimate Benediction Scroll (Bound) ×30",
+        "Life Crystal (Bound) ×50",
+        "Holiday Lollipop (Bound) ×100",
+        "Holiday Tree Cookie (Bound) ×100",
+        "Festival Champagne (Bound) ×100",
+        "Ultimate Materials Selection Chest (Bound) ×10",
+        "Draconic Materials Selection Bundle (Bound) ×10",
+        "Mysterious Pet Chest (Bound) ×100"
+      ],
+      "sourceName": "Steam · офіційне оголошення AION 2",
+      "sourceUrl": "https://store.steampowered.com/news/app/3393110/view/670636273800579324"
+    },
     {
       "code": "SEASON2CELEBRATION",
       "title": "Подарунок до другого сезону",
@@ -53,4 +83,4 @@
       "sourceUrl": "https://store.steampowered.com/news/app/3393110/view/675137971401261150?curator_clanid=41316928&l=english"
     }
   ]
-}
+}\n
