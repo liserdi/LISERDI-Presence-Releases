@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAtUtc": "2026-12-28T02:54:00Z",
+  "updatedAtUtc": "2026-12-28T02:59:00Z",
   "campaigns": [
     {
       "id": "aion2-holidays-in-atreia-season2-2026",
@@ -13,7 +13,7 @@
       "claimUntilUtc": "2027-01-20T07:59:00Z",
       "requiresPaidSubscription": false,
       "isInGameReward": true,
-      "verifiedAtUtc": "2026-12-28T02:54:00Z",
+      "verifiedAtUtc": "2026-12-28T02:59:00Z",
       "rewards": [
         {
           "name": "Resurrection Spiritstone (Bound)",
