@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAtUtc": "2026-12-28T00:00:00Z",
+  "updatedAtUtc": "2026-12-28T02:54:00Z",
   "codes": [
     {
       "code": "AION2WITHYOU",
@@ -8,7 +8,7 @@
       "region": "Global",
       "status": "active",
       "confirmedActive": true,
-      "verifiedAtUtc": "2026-12-28T00:00:00Z",
+      "verifiedAtUtc": "2026-12-28T02:54:00Z",
       "expiresAtUtc": null,
       "expiryLabel": "До техобслуговування 03.03.2027",
       "rewards": [
@@ -38,7 +38,7 @@
       "region": "Global",
       "status": "active",
       "confirmedActive": true,
-      "verifiedAtUtc": "2026-12-28T00:00:00Z",
+      "verifiedAtUtc": "2026-12-28T02:54:00Z",
       "expiresAtUtc": null,
       "expiryLabel": "До техобслуговування 10.03.2027",
       "rewards": [
@@ -61,7 +61,7 @@
       "region": "Global",
       "status": "active",
       "confirmedActive": true,
-      "verifiedAtUtc": "2026-12-28T00:00:00Z",
+      "verifiedAtUtc": "2026-12-28T02:54:00Z",
       "expiresAtUtc": "2027-03-03T07:00:00Z",
       "expiryLabel": "03.03.2027 о 08:00 CET",
       "rewards": [
