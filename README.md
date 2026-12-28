@@ -2,7 +2,7 @@
 
 This repository contains published Windows x64 binaries and the remotely maintained AION 2 coupon data feed for LISERDI Presence.
 
-The application source code remains in the private repository [LISERDI-Voice](https://github.com/liserdi/LISERDI-Voice).
+The application source code is published in [LISERDI-Presence](https://github.com/liserdi/LISERDI-Presence).
 
 ## Download
 
@@ -22,7 +22,8 @@ The app reads [data/aion2-coupons.json](data/aion2-coupons.json) for confirmed a
 
 Each release contains:
 
-- `LISERDI-Presence.exe` — the application.
-- `SHA256SUMS.txt` — checksum for the executable.
+- `LISERDI-Presence.exe` — self-contained application; no separate .NET runtime is required.
+- `LISERDI-Presence-Net10.exe` — smaller build for systems with .NET 10 Desktop Runtime installed.
+- `SHA256SUMS.txt` — SHA-256 checksums for the release executables.
 
 No source code, secrets, user settings, game traffic, or personal data are published here.
