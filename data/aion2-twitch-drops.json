@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAtUtc": "2027-01-02T07:37:03.836714Z",
+  "updatedAtUtc": "2027-01-02T07:38:12.001242Z",
   "campaigns": [
     {
       "id": "aion2-twitch-1852363463724707",
-      "title": "Twitch Drops",
+      "title": "Holidays in Atreia — Season 2 Twitch Drops",
       "campaignType": "watch",
       "region": "Global",
       "description": "Дивись Twitch-стрими AION 2 під час кампанії. Нагороди відкриваються за накопичений час перегляду; зароблені Drops потрібно забрати з інвентарю Twitch до вказаного дедлайну.",
@@ -13,7 +13,7 @@
       "claimUntilUtc": "2027-01-20T07:59:00Z",
       "requiresPaidSubscription": false,
       "isInGameReward": true,
-      "verifiedAtUtc": "2027-01-02T07:37:03.836714Z",
+      "verifiedAtUtc": "2027-01-02T07:38:12.001242Z",
       "rewards": [
         {
           "name": "Resurrection Spiritstone (Bound)",
