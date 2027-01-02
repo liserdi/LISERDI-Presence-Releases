@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAtUtc": "2027-01-02T07:36:13.629338Z",
+  "updatedAtUtc": "2027-01-02T07:37:03.836714Z",
   "campaigns": [
     {
       "id": "aion2-twitch-1852363463724707",
@@ -13,8 +13,13 @@
       "claimUntilUtc": "2027-01-20T07:59:00Z",
       "requiresPaidSubscription": false,
       "isInGameReward": true,
-      "verifiedAtUtc": "2027-01-02T07:36:13.629338Z",
+      "verifiedAtUtc": "2027-01-02T07:37:03.836714Z",
       "rewards": [
+        {
+          "name": "Resurrection Spiritstone (Bound)",
+          "quantity": "×15",
+          "watchMinutes": 30
+        },
         {
           "name": "Customization Voucher (Bound)",
           "quantity": "×3",
@@ -61,7 +66,7 @@
       "claimUntilUtc": "2027-01-20T07:59:00Z",
       "requiresPaidSubscription": false,
       "isInGameReward": true,
-      "verifiedAtUtc": "2027-01-02T07:36:13.629338Z",
+      "verifiedAtUtc": "2027-01-02T07:37:03.836714Z",
       "rewards": [
         {
           "name": "Resurrection Spiritstone (Bound)",
